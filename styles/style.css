@@ -3,11 +3,11 @@ header {
     display: flex;
     flex-direction: row;
     background-color: rgb(35, 39, 42);
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     border-bottom: 5px solid rgb(20, 147, 214);
     height: 100px;
-    padding-left: 0 10px;
+    padding: 0 10%;
 
     
 }
@@ -105,8 +105,8 @@ body {
     background-color: rgb(35, 39, 42);
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
-    padding: 20px;
+    justify-content: space-between;
+    padding: 20px 10%;
     font-size: 16px;
 
 
@@ -185,9 +185,89 @@ body {
 footer {
 
     background-color: rgb(20, 147, 214);
-    color: white;
+    color: rgb(255, 255, 255);
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 30px 0 ;
 
 }
+
+#seccion4 {
+
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(255, 255, 255);
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 10% ;
+
+}
+
+#seccion4 div  {
+
+    display: flex;
+    flex-direction: column;
+}
+
+#izquierda {
+
+    width: 70%;
+  
+}
+
+#izquierda p {
+
+    font-size: 15px;
+    margin: 0 0 15px 0;
+}
+
+#izquierda h3 {
+
+    margin: 0 0 10px 0;
+}
+
+#izquierda #oscuro {
+
+    background-color: rgb(55, 71, 70);
+    color: rgb(255, 255, 255);
+    padding: 15px;
+
+}
+
+#izquierda img {
+
+    width: 100%;
+    height: 200px;
+
+}
+
+#derecha {
+
+    width: 25%;
+   
+}
+
+#texto {
+
+    background-color: rgb(55, 71, 70);
+    color: rgb(255, 255, 255);
+    padding: 20px 15px;
+    
+}
+
+#texto p{
+
+    font-size: 15px;
+    margin: 0;
+
+}
+
+#texto h3 {
+
+    margin: 0 0 15px 0;
+
+}
+
+
+
