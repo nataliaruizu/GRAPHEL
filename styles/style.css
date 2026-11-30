@@ -162,6 +162,7 @@ body {
     align-items: center;
     text-align: center;
     justify-content: space-around;
+    background-color: rgb(244, 244, 244);
 
 }
 
@@ -197,7 +198,7 @@ footer {
 
     display: flex;
     flex-direction: row;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(244, 244, 244);
     justify-content: space-between;
     align-items: flex-start;
     padding: 20px 10% ;
@@ -248,11 +249,11 @@ footer {
    
 }
 
-#texto {
+#texto{
 
-    background-color: rgb(55, 71, 70);
     color: rgb(255, 255, 255);
     padding: 20px 15px;
+    background-color: rgb(55, 71, 70);
     
 }
 
@@ -268,6 +269,126 @@ footer {
     margin: 0 0 15px 0;
 
 }
+
+#seccion5 {
+
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(244, 244, 244);
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 10% ;
+
+}
+
+#izquierda5, #izquierda6 {
+
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  
+}
+
+#izquierda5 p {
+
+    font-size: 15px;
+    margin: 0;
+}
+
+#izquierda5 h3, #izquierda5 h4, #izquierda6 h5{
+
+    margin: 0 0 10px 0;
+}
+
+#izquierda5 div {
+
+    padding: 30px 25px;
+    background-color: rgb(228 228 228);
+}
+
+#derecha5, #derecha6 {
+
+    width: 25%;
+   
+}
+
+#seccion5 #texto5 {
+
+    color: rgb(255, 255, 255);
+    padding: 20px 15px;
+    background-color: rgb(55, 71, 70);
+    
+}
+
+#seccion5 #texto5 p {
+
+    font-size: 15px;
+    margin: 0;
+
+}
+
+#seccion5 #texto5 h3 {
+
+    margin: 0 0 15px 0;
+
+}
+
+#seccion6 {
+
+    background-color: rgb(244, 244, 244);
+     display: flex;
+    flex-direction: row;
+    background-color: rgb(244, 244, 244);
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px 10% ;
+}
+
+#seccion6 p {
+
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    border: 5px solid rgb(255, 255, 255);
+
+}
+
+#seccion6 a{
+
+    text-decoration: none;
+    background-color: rgb(227, 76, 38);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+    width: 95%;
+}
+
+#seccion6 #texto6 {
+
+    color: rgb(255, 255, 255);
+    padding: 20px 15px;
+    background-color: rgb(55, 71, 70);
+    
+}
+
+#seccion6 #texto6 p {
+
+    font-size: 15px;
+    margin: 0;
+    background-color: rgb(55, 71, 70);
+
+}
+
+#seccion6 #texto6 h3 {
+
+    margin: 0 0 15px 0;
+
+}
+
+
 
 
 
